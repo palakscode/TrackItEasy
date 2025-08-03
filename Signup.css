@@ -1,0 +1,57 @@
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  background-image: url('https://media.istockphoto.com/id/1244089840/vector/online-banking-app-landing-page-smart-wallet-concept-with-credit-debit-card-payment.jpg?s=2048x2048&w=is&k=20&c=I4oW8beyA93GvO4KvtP_q0Bm7lcs_56HFZHn7BrL43E='); /* Your uploaded image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.login-box {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  padding: 40px;
+}
+
+
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #265299;
+}
+
+input, select {
+  border-radius: 8px !important;
+  border: none !important;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.input-group-text {
+  background-color: #0052d4;
+  color: white;
+}
+
+.login-btn {
+  background-color: #007BFF;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+}
+.login-btn:hover {
+  /*background-color: #003a9c;*/
+  background-color: #0056b3;
+}
+
+.login-box img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+}
+

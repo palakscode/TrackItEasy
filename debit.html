@@ -1,0 +1,104 @@
+</body>
+</html> ye credit ka hy   <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Debit | TrackItEasy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="credit.css" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="glass-card">
+    <h3>Debit</h3>
+
+    <div class="text-center mb-3">
+      <img src="images/cashback.png" alt="User Icon" width="80" height="80">
+    </div>
+
+    <form id="debitForm">
+      <!-- Date Field -->
+      <div class="input-group mb-3">
+        <span class="input-group-text"><i class="fa-solid fa-calendar-days"></i></span>
+        <input type="date" class="form-control" name="date" required>
+      </div>
+
+      <!-- Note Field -->
+      <div class="input-group mb-3">
+        <span class="input-group-text"><i class="fa-solid fa-money-bill-wave"></i></span>
+        <input type="text" class="form-control" name="note" list="noteOptions" placeholder="Enter note" required>
+        <datalist id="noteOptions">
+          <option value="Groceries">
+          <option value="Rent">
+          <option value="Shopping">
+          <option value="Bills">
+        </datalist>
+      </div>
+
+      <!-- Amount Field -->
+      <div class="input-group mb-3">
+        <span class="input-group-text"><i class="fa-solid fa-sack-dollar"></i></span>
+        <input type="number" class="form-control" name="debit" placeholder="Enter Amount" required min="1">
+      </div>
+
+      <button type="submit" class="btn btn-submit w-100">Submit Debit</button>
+    </form>
+
+    <!-- Navigation Buttons -->
+    <div class="mt-4 text-center">
+      <a href="index.html" class="btn btn-secondary me-2">🏠 Back to Dashboard</a>
+    </div>
+  </div>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script>
+document.getElementById("debitForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  const form = e.target;
+  //const uid = localStorage.getItem("uid"); // Replace with dynamic user id if available
+  const userId = sessionStorage.getItem("userId");
+  const date = form.date.value;
+  const note = form.note.value;
+  const debit = form.debit.value;
+  const credit = 0;
+
+  const formData = new FormData();
+  formData.append("uid", userId);
+  formData.append("date", date);
+  formData.append("note", note);
+  formData.append("debit", debit);
+  formData.append("credit", credit);
+
+  fetch("https://codingshika.com/APP/EXP/insert_debit.php", {
+    method: "POST",
+    body: formData,
+  })
+    .then(response => response.json())
+    .then(data => {
+      console.log(data);
+
+      Swal.fire({
+        icon: "success",
+        title: "Success",
+        text: "Debit  successfully!",
+      });
+      form.reset();
+    })
+    .catch(error => {
+      console.error("Error:", error);
+      Swal.fire({
+        icon: "error",
+        title: "Error",
+        text: "Failed to add credit. Try again.",
+      });
+    });
+});
+</script>
+</body>
+</html>

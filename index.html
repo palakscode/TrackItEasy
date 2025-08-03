@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Index - Bootslander Bootstrap Template</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Bootslander
+  * Template URL: https://bootstrapmade.com/bootslander-free-bootstrap-landing-page-template/
+  * Updated: Aug 07 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.png" alt=""> -->
+        <h1 class="sitename">TrackItEasy</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+  <li><a href="#hero" class="active">Home</a></li>
+  <li><a href="#about">About</a></li>
+  <li><a href="#features">Features</a></li>
+  <li><a href="#gallery">Gallery</a></li>
+  <li><a href="#team">Team</a></li>
+
+  <!-- ✅ New Transactions Dropdown Starts Here -->
+  <li class="dropdown"><a href="#"><span>Transactions</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+    <ul>
+      <li><a href="credit.html">Credit</a></li>
+      <li><a href="debit.html">Debit</a></li>
+      <li><a href="transactions.html">Transaction History</a></li>
+    </ul>
+  </li>
+  <!-- ✅ Transactions Dropdown Ends Here -->
+
+  <!-- Existing dropdown - keep it as is if needed -->
+  <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+    <ul>
+      <li><a href="#">Dropdown 1</a></li>
+      <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+        <ul>
+          <li><a href="#">Deep Dropdown 1</a></li>
+          <li><a href="#">Deep Dropdown 2</a></li>
+          <li><a href="#">Deep Dropdown 3</a></li>
+          <li><a href="#">Deep Dropdown 4</a></li>
+          <li><a href="#">Deep Dropdown 5</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Dropdown 2</a></li>
+      <li><a href="#">Dropdown 3</a></li>
+      <li><a href="#">Dropdown 4</a></li>
+    </ul>
+  </li>
+
+  <li><a href="#contact">Contact</a></li>
+</ul>
+
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+      <img src="assets/img/hero-bg-2.jpg" alt="" class="hero-bg">
+
+      <div class="container">
+        <div class="row gy-4 justify-content-between">
+          <div class="col-lg-4 order-lg-last hero-img" data-aos="zoom-out" data-aos-delay="100">
+            <img src="assets/img/hero-img.png" class="img-fluid animated" alt="">
+          </div>
+
+          <div class="col-lg-6  d-flex flex-column justify-content-center" data-aos="fade-in">
+            <h1>Banking Simplified. Life Amplified. <span>TrackItEasy</span></h1>
+            <p>Track Karo, Save Karo, Grow Karo</p>
+            <div class="d-flex">
+              <a href="#about" class="btn-get-started">Get Started</a>
+              <a href="https://www.youtube.com/watch?v=Y7f98aduVJ8" class="glightbox btn-watch-video d-flex align-items-center"><i class="bi bi-play-circle"></i><span>Watch Video</span></a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <svg class="hero-waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28 " preserveAspectRatio="none">
+        <defs>
+          <path id="wave-path" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z"></path>
+        </defs>
+        <g class="wave1">
+          <use xlink:href="#wave-path" x="50" y="3"></use>
+        </g>
+        <g class="wave2">
+          <use xlink:href="#wave-path" x="50" y="0"></use>
+        </g>
+        <g class="wave3">
+          <use xlink:href="#wave-path" x="50" y="9"></use>
+        </g>
+      </svg>
+
+    </section><!-- /Hero Section -->
+
+    
+    <!-- About Section -->
+<section id="about" class="about section">
+
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+    <div class="row align-items-xl-center gy-5">
+
+      <div class="col-xl-5 content">
+        <h3>About Trackieasy Bank</h3>
+        <h2>Empowering Your Financial Journey</h2>
+        <p>At Trackieasy Bank, we are committed to offering innovative, secure, and customer-friendly banking solutions. Whether you're saving for the future, making investments, or just handling everyday transactions — we're here for you.</p>
+        <a href="#" class="read-more"><span>Learn More</span> <i class="bi bi-arrow-right"></i></a>
+      </div>
+
+      <div class="col-xl-7">
+        <div class="row gy-4 icon-boxes">
+
+          <!-- Savings -->
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="icon-box">
+              <i class="bi bi-piggy-bank-fill"></i>
+              <h3>Secure Savings</h3>
+              <p>Grow your money safely with our high-interest savings accounts and flexible deposit options.</p>
+            </div>
+          </div>
+
+          <!-- Digital Banking -->
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="icon-box">
+              <i class="bi bi-phone-fill"></i>
+              <h3>Digital Banking</h3>
+              <p>Access your accounts 24/7 with our user-friendly mobile and online banking services.</p>
+            </div>
+          </div>
+
+          <!-- Credit Services -->
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="icon-box">
+              <i class="bi bi-credit-card-2-back-fill"></i>
+              <h3>Credit & Loans</h3>
+              <p>Get instant approval on credit cards, personal loans, and other financial support with low interest.</p>
+            </div>
+          </div>
+
+          <!-- Customer Support -->
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="icon-box">
+              <i class="bi bi-people-fill"></i>
+              <h3>Personal Support</h3>
+              <p>Our expert team is always ready to assist you with any banking need — online or at branches.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+<!-- /About Section -->
+
+                  
+
+    
+    <!-- Features Section -->
+<section id="features" class="features section">
+  <div class="container">
+    <div class="row gy-4">
+
+      <!-- Online Banking -->
+      <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="features-item">
+          <i class="bi bi-phone" style="color: #5578ff;"></i>
+          <h3><a href="#" class="stretched-link">Online Banking</a></h3>
+        </div>
+      </div>
+
+      <!-- Easy Loans -->
+      <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="features-item">
+          <i class="bi bi-cash-coin" style="color: #ff5828;"></i>
+          <h3><a href="#" class="stretched-link">Easy Loans</a></h3>
+        </div>
+      </div>
+
+      <!-- Secure Payments -->
+      <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="features-item">
+          <i class="bi bi-shield-lock" style="color: #11dbcf;"></i>
+          <h3><a href="#" class="stretched-link">Secure Payments</a></h3>
+        </div>
+      </div>
+
+      <!-- 24/7 Support -->
+      <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="400">
+        <div class="features-item">
+          <i class="bi bi-headset" style="color: #29cc61;"></i>
+          <h3><a href="#" class="stretched-link">24/7 Support</a></h3>
+        </div>
+      </div>
+
+      <!-- Investment Plans -->
+      <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="500">
+        <div class="features-item">
+          <i class="bi bi-graph-up-arrow" style="color: #e80368;"></i>
+          <h3><a href="#" class="stretched-link">Investment Plans</a></h3>
+        </div>
+      </div>
+
+      <!-- ATM Access -->
+      <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="600">
+        <div class="features-item">
+          <i class="bi bi-credit-card-2-back" style="color: #ffa76e;"></i>
+          <h3><a href="#" class="stretched-link">ATM Access</a></h3>
+        </div>
+      </div>
+
+      <!-- Mobile App -->
+      <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="700">
+        <div class="features-item">
+          <i class="bi bi-app-indicator" style="color: #b20969;"></i>
+          <h3><a href="#" class="stretched-link">Mobile App</a></h3>
+        </div>
+      </div>
+
+      <!-- Insurance Services -->
+      <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="800">
+        <div class="features-item">
+          <i class="bi bi-hospital" style="color: #e361ff;"></i>
+          <h3><a href="#" class="stretched-link">Insurance Services</a></h3>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- /Features Section -->
+
+
+    <!-- Stats Section -->
+<section id="stats" class="stats section bg-light">
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+    <div class="row gy-4 text-center">
+
+      <!-- Satisfied Clients -->
+      <div class="col-lg-3 col-md-6">
+        <div class="stats-item">
+          <i class="bi bi-emoji-smile fs-1 text-primary mb-2"></i>
+          <h3 class="purecounter" data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="1">0</h3>
+          <p class="text-muted">Satisfied Account Holders</p>
+        </div>
+      </div>
+
+      <!-- Completed Transactions -->
+      <div class="col-lg-3 col-md-6">
+        <div class="stats-item">
+          <i class="bi bi-journal-richtext fs-1 text-success mb-2"></i>
+          <h3 class="purecounter" data-purecounter-start="0" data-purecounter-end="521" data-purecounter-duration="1">0</h3>
+          <p class="text-muted">Secure Transactions</p>
+        </div>
+      </div>
+
+      <!-- Support Hours -->
+      <div class="col-lg-3 col-md-6">
+        <div class="stats-item">
+          <i class="bi bi-headset fs-1 text-warning mb-2"></i>
+          <h3 class="purecounter" data-purecounter-start="0" data-purecounter-end="1463" data-purecounter-duration="1">0</h3>
+          <p class="text-muted">Customer Support Hours</p>
+        </div>
+      </div>
+
+      <!-- Banking Staff -->
+      <div class="col-lg-3 col-md-6">
+        <div class="stats-item">
+          <i class="bi bi-people fs-1 text-danger mb-2"></i>
+          <h3 class="purecounter" data-purecounter-start="0" data-purecounter-end="15" data-purecounter-duration="1">0</h3>
+          <p class="text-muted">Expert Banking Staff</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- /Stats Section -->
+
+<!-- Details Section -->
+    <section id="details" class="details section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Details</h2>
+        <div><span>Check Our</span> <span class="description-title">Details</span></div>
+      </div><!-- End Section Title -->
+
+    <div class="container">
+
+  <div class="row gy-4 align-items-center features-item">
+    <div class="col-md-5 d-flex align-items-center" data-aos="zoom-out" data-aos-delay="100">
+      <img src="assets/img/details-1.png" class="img-fluid" alt="">
+    </div>
+    <div class="col-md-7" data-aos="fade-up" data-aos-delay="100">
+      <h3>Trusted Digital Banking Experience</h3>
+      <p class="fst-italic">
+        Trackieasy Bank is committed to bringing a secure, fast, and user-friendly banking experience to every customer, anytime and anywhere.
+      </p>
+      <ul>
+        <li><i class="bi bi-check"></i><span> Safe & encrypted transactions with 24/7 access.</span></li>
+        <li><i class="bi bi-check"></i> <span>Mobile-first banking platform for modern users.</span></li>
+        <li><i class="bi bi-check"></i> <span>Personalized services for every financial need.</span></li>
+      </ul>
+    </div>
+  </div><!-- Features Item -->
+
+  <div class="row gy-4 align-items-center features-item">
+    <div class="col-md-5 order-1 order-md-2 d-flex align-items-center" data-aos="zoom-out" data-aos-delay="200">
+      <img src="assets/img/details-2.png" class="img-fluid" alt="">
+    </div>
+    <div class="col-md-7 order-2 order-md-1" data-aos="fade-up" data-aos-delay="200">
+      <h3>Innovative Services Backed by Technology</h3>
+      <p class="fst-italic">
+        At Trackieasy Bank, we believe in simplifying banking through smart digital solutions.
+      </p>
+      <p>
+        From instant account setup to seamless payments and smart loan approvals, our platform uses cutting-edge technology to make banking simple and efficient. Our AI-driven tools help you manage your money better every day.
+      </p>
+    </div>
+  </div><!-- Features Item -->
+
+  <div class="row gy-4 align-items-center features-item">
+    <div class="col-md-5 d-flex align-items-center" data-aos="zoom-out">
+      <img src="assets/img/details-3.png" class="img-fluid" alt="">
+    </div>
+    <div class="col-md-7" data-aos="fade-up">
+      <h3>Customer First Approach</h3>
+      <p>We prioritize your trust and satisfaction by offering transparent services and dedicated support at every step of your journey with us.</p>
+      <ul>
+        <li><i class="bi bi-check"></i> <span>Dedicated relationship managers for premium users.</span></li>
+        <li><i class="bi bi-check"></i><span> Instant chat and voice support to resolve queries.</span></li>
+        <li><i class="bi bi-check"></i> <span>Feedback-based improvements to serve you better.</span></li>
+      </ul>
+    </div>
+  </div><!-- Features Item -->
+
+  <div class="row gy-4 align-items-center features-item">
+    <div class="col-md-5 order-1 order-md-2 d-flex align-items-center" data-aos="zoom-out">
+      <img src="assets/img/details-4.png" class="img-fluid" alt="">
+    </div>
+    <div class="col-md-7 order-2 order-md-1" data-aos="fade-up">
+      <h3>Secure. Smart. Seamless.</h3>
+      <p class="fst-italic">
+        We’ve built Trackieasy Bank with the highest security standards and future-ready digital infrastructure.
+      </p>
+      <p>
+        Enjoy peace of mind with robust fraud detection, real-time alerts, and biometric authentication. Whether you're transferring funds or investing for the future — we've got you covered.
+      </p>
+    </div>
+  </div><!-- Features Item -->
+
+</div>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Gallery</h2>
+        <div><span>Check Our</span> <span class="description-title">Gallery</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-0">
+
+          <div class="col-lg-3 col-md-4">
+  <div class="gallery-item">
+    <a href="assets/img/gallery/gallery-1 (2).jpg" class="glightbox" data-gallery="images-gallery">
+      <img src="assets/img/gallery/gallery-1 (2).jpg" alt="Gallery Image" class="img-fluid">
+    </a>
+  </div>
+</div>
+
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-2 (2).jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/gallery-2 (2).jpg" alt="Gallery Image" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-3 (2).jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/gallery-3 (2).jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-4 (2).jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/gallery-4 (2).jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-5 (2).jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/gallery-5 (2).jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-6 (2).jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/gallery-6 (2).jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-7 (2).jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/gallery-7 (2).jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-8 (2).jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/gallery-8 (2).jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Gallery Section -->
+
+    <!-- Testimonials Section -->
+<section id="testimonials" class="testimonials section dark-background position-relative">
+
+  <img src="assets/img/testimonials-bg.jpg" class="testimonials-bg" alt="Banking Testimonial Background">
+
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+    <div class="swiper init-swiper">
+      <script type="application/json" class="swiper-config">
+        {
+          "loop": true,
+          "speed": 600,
+          "autoplay": {
+            "delay": 5000
+          },
+          "slidesPerView": "auto",
+          "pagination": {
+            "el": ".swiper-pagination",
+            "type": "bullets",
+            "clickable": true
+          }
+        }
+      </script>
+
+      <div class="swiper-wrapper">
+
+        <!-- Testimonial 1: Business Client -->
+        <div class="swiper-slide">
+          <div class="testimonial-item text-center">
+            <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="Rohit Sharma">
+            <h3>Rohit Sharma</h3>
+            <h4>Business Account Holder</h4>
+            <div class="stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p>
+              <i class="bi bi-quote quote-icon-left"></i>
+              <span>The business banking features are top-notch. Real-time alerts, easy payroll transfers, and fast loan approvals have helped my company grow rapidly.</span>
+              <i class="bi bi-quote quote-icon-right"></i>
+            </p>
+          </div>
+        </div>
+
+        <!-- Testimonial 2: Student -->
+        <div class="swiper-slide">
+          <div class="testimonial-item text-center">
+            <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="Ananya Verma">
+            <h3>Rohit Gautam</h3>
+            <h4>Student Account</h4>
+            <div class="stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p>
+              <i class="bi bi-quote quote-icon-left"></i>
+              <span>I opened my student account in minutes. No paperwork! I get monthly expense tracking and zero balance facility. It’s perfect for campus life!</span>
+              <i class="bi bi-quote quote-icon-right"></i>
+            </p>
+          </div>
+        </div>
+
+        <!-- Testimonial 3: NRI -->
+        <div class="swiper-slide">
+          <div class="testimonial-item text-center">
+            <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="Rajiv Mehta">
+            <h3>Rajiv Mehta</h3>
+            <h4>NRI Account Holder</h4>
+            <div class="stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p>
+              <i class="bi bi-quote quote-icon-left"></i>
+              <span>Managing my finances from the US has become so easy. Currency exchange rates are transparent, and international transfers are seamless and fast.</span>
+              <i class="bi bi-quote quote-icon-right"></i>
+            </p>
+          </div>
+        </div>
+
+        <!-- Testimonial 4: Senior Citizen -->
+        <div class="swiper-slide">
+          <div class="testimonial-item text-center">
+            <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="Meena Kapoor">
+            <h3>Meena Kapoor</h3>
+            <h4>Senior Citizen Pensioner</h4>
+            <div class="stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p>
+              <i class="bi bi-quote quote-icon-left"></i>
+              <span>The senior citizen plan offers high interest and regular pension deposits on time. Their support team is polite and always helps patiently.</span>
+              <i class="bi bi-quote quote-icon-right"></i>
+            </p>
+          </div>
+        </div>
+
+        <!-- Testimonial 5: App User -->
+        <div class="swiper-slide">
+          <div class="testimonial-item text-center">
+            <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="Neha Joshi">
+            <h3>Neha Joshi</h3>
+            <h4>Mobile Banking User</h4>
+            <div class="stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p>
+              <i class="bi bi-quote quote-icon-left"></i>
+              <span>The mobile app is fantastic! I can transfer funds, open FD, block my card — all with just a few taps. Very user-friendly and secure.</span>
+              <i class="bi bi-quote quote-icon-right"></i>
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Team Section -->
+    <section id="team" class="team section">
+<!-- Section Title -->
+<div class="container section-title" data-aos="fade-up">
+  <h2>Team</h2>
+  <div><span>Meet Our</span> <span class="description-title">Banking Experts</span></div>
+</div><!-- End Section Title -->
+
+<div class="container">
+  <div class="row gy-5">
+
+    <!-- Member 1 -->
+    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+      <div class="member">
+        <div class="pic"><img src="assets/img/team/team-ceo.jpg" class="img-fluid" alt=""></div>
+        <div class="member-info">
+          <h4>Amit Khanna</h4>
+          <span>Chief Executive Officer</span>
+          <div class="social">
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Member 2 -->
+    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+      <div class="member">
+        <div class="pic"><img src="assets/img/team/team-customer.jpg" class="img-fluid" alt=""></div>
+        <div class="member-info">
+          <h4>Ritika Sharma</h4>
+          <span>Customer Relationship Manager</span>
+          <div class="social">
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Member 3 -->
+    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+      <div class="member">
+        <div class="pic"><img src="assets/img/team/team-digital.jpg" class="img-fluid" alt=""></div>
+        <div class="member-info">
+          <h4>Vikram Patel</h4>
+          <span>Head of IT & Security</span>
+          <div class="social">
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Member 4 -->
+    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+      <div class="member">
+        <div class="pic"><img src="assets/img/team/team-it.jpg" class="img-fluid" alt=""></div>
+        <div class="member-info">
+          <h4>Rahul Sen</h4>
+          <span>Loan Services Specialist</span>
+          <div class="social">
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Member 5 -->
+    <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+      <div class="member">
+        <div class="pic"><img src="assets/img/team/team-loan.jpg" class="img-fluid" alt=""></div>
+        <div class="member-info">
+          <h4>Neha Roy</h4>
+          <span>Digital Banking Officer</span>
+          <div class="social">
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div><!-- /Team Section -->
+
+
+    
+
+    <section id="faq" class="faq section light-background">
+  <div class="container-fluid">
+    <div class="row gy-4">
+
+      <div class="col-lg-7 d-flex flex-column justify-content-center order-2 order-lg-1">
+        <div class="content px-xl-5" data-aos="fade-up" data-aos-delay="100">
+          <h3><span>TrackItEasy: </span><strong>Frequently Asked Questions</strong></h3>
+          <p>
+            Find answers to common queries about our digital banking platform, services, and security. We're here to make your banking experience smooth and safe.
+          </p>
+        </div>
+
+        <div class="faq-container px-xl-5" data-aos="fade-up" data-aos-delay="200">
+
+          <div class="faq-item faq-active">
+            <i class="faq-icon bi bi-question-circle"></i>
+            <h3>How can I create a new account with TrackItEasy?</h3>
+            <div class="faq-content">
+              <p>You can easily register by clicking on the “Sign Up” button on the homepage and filling in your mobile number, username, and opening balance.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div>
+
+          <div class="faq-item">
+            <i class="faq-icon bi bi-question-circle"></i>
+            <h3>Is my personal and financial information secure?</h3>
+            <div class="faq-content">
+              <p>Yes, TrackItEasy uses industry-standard encryption and security protocols to ensure your data is protected at all times.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div>
+
+          <div class="faq-item">
+            <i class="faq-icon bi bi-question-circle"></i>
+            <h3>Can I check my transaction history online?</h3>
+            <div class="faq-content">
+              <p>Absolutely! Once you're logged in, navigate to the "Transaction History" section to view your complete transaction records in real time.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div>
+
+          <div class="faq-item">
+            <i class="faq-icon bi bi-question-circle"></i>
+            <h3>What should I do if I forget my mobile number?</h3>
+            <div class="faq-content">
+              <p>For security reasons, mobile number is your primary login credential. Please contact our support team to retrieve or update your registered number.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div>
+
+          <div class="faq-item">
+            <i class="faq-icon bi bi-question-circle"></i>
+            <h3>Can I add or withdraw funds anytime?</h3>
+            <div class="faq-content">
+              <p>Yes, TrackItEasy allows you to credit or debit your digital account 24/7 with complete tracking and history available.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div>
+
+        </div>
+      </div>
+      
+      <div class="col-lg-5 order-1 order-lg-2">
+       <img src="assets/img/faq.jpg" class="img-fluid" alt="" data-aos="zoom-in" data-aos-delay="100"> 
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <div><span>Check Our</span> <span class="description-title">Contact</span></div>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4">
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
+              <i class="bi bi-geo-alt flex-shrink-0"></i>
+              <div>
+                <h3>Address</h3>
+                <p>A108 Adam Street, Gonda, UP 271001</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+              <i class="bi bi-telephone flex-shrink-0"></i>
+              <div>
+                <h3>Call Us</h3>
+                <p>+91 800 477 9532</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+              <i class="bi bi-envelope flex-shrink-0"></i>
+              <div>
+                <h3>Email Us</h3>
+                <p>palakgupta@gmail.com</p>
+              </div>
+            </div><!-- End Info Item -->
+
+          </div>
+
+          <div class="col-lg-8">
+            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                </div>
+
+                <div class="col-md-6 ">
+                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your message has been sent. Thank you!</div>
+
+                  <button type="submit">Send Message</button>
+                </div>
+
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+  <div class="container footer-top">
+    <div class="row gy-4">
+
+      <!-- Bank Info -->
+      <div class="col-lg-4 col-md-6 footer-about">
+        <a href="index.html" class="logo d-flex align-items-center">
+          <span class="sitename">SecureBank</span>
+        </a>
+        <div class="footer-contact pt-3">
+          <p>123 Finance Avenue</p>
+          <p>Mumbai, MH 400001</p>
+          <p class="mt-3"><strong>Phone:</strong> <span>+91 1800 123 4567</span></p>
+          <p><strong>Email:</strong> <span>support@securebank.com</span></p>
+        </div>
+        <div class="social-links d-flex mt-4">
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-lg-2 col-md-3 footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+
+      <!-- Banking Services -->
+      <div class="col-lg-2 col-md-3 footer-links">
+        <h4>Banking Services</h4>
+        <ul>
+          <li><a href="#">Personal Banking</a></li>
+          <li><a href="#">Business Banking</a></li>
+          <li><a href="#">Loans</a></li>
+          <li><a href="#">Cards</a></li>
+          <li><a href="#">Net Banking</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="col-lg-4 col-md-12 footer-newsletter">
+        <h4>Subscribe for Updates</h4>
+        <p>Get updates on new offers, interest rates, and security tips directly in your inbox.</p>
+        <form action="forms/newsletter.php" method="post" class="php-email-form">
+          <div class="newsletter-form">
+            <input type="email" name="email" placeholder="Enter your email"><input type="submit" value="Subscribe">
+          </div>
+          <div class="loading">Loading</div>
+          <div class="error-message"></div>
+          <div class="sent-message">You have successfully subscribed!</div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div class="container copyright text-center mt-4">
+    <p>© Copyright <strong class="px-1 sitename">SecureBank</strong> All Rights Reserved</p>
+    <div class="credits">
+      Designed by <a href="#">YourWebTeam</a>
+    </div>
+  </div>
+
+</footer>
+
+<!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
